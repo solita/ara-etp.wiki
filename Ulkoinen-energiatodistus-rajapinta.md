@@ -7,6 +7,6 @@ Rajapinnan testaus ja kokeilu pitää ensisijaisesti tehdä testiympäristössä
 # Rajapinta
 
 Rajapinta löytyy poluista:
-- POST /api/external/energiatodistukset/2013
-- POST /api/external/energiatodistukset/2018
+- /api/external/energiatodistukset/2013
+- /api/external/energiatodistukset/2018
 
