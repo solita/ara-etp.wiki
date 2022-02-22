@@ -50,9 +50,10 @@ Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytet
 
 ## Viitteet muuhun tietoon
 Energiatodistuksen tiedoissa on viitteitä myös muuhun rekisterin tietoon:
-* YritysId - laskutettavan yrityksen tunnus
-* LaskutusosoiteId - laskutusosoitteen tunnus, joka on joko laskutettavan yrityksen tunnus tai -1 joka tarkoittaa henkilökohtaista laskutusta.
-* EnergiatodistusId - korvattavan energiatodistuksen tunnus
+* `Integer YritysId` - laskutettavan yrityksen tunnus
+* `Integer LaskutusosoiteId` - laskutusosoitteen tunnus, joka on joko laskutettavan yrityksen tunnus tai -1 joka tarkoittaa henkilökohtaista laskutusta.
+* `Integer EnergiatodistusId` - korvattavan energiatodistuksen tunnus
+* `String Postinumero` - postinumero merkkijono (5-merkkiä sisältää etunollat), joka viittaa järjestelmässä oleviin postinumeroihin
 
 ## Palvelun vastaus
 
