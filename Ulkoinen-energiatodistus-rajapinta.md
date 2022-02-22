@@ -50,13 +50,13 @@ Location: /api/external/energiatodistukset/2018/id
 ```
 jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisältää varoituksia jos joidenkin lukuarvojen varoituksen raja-arvot on ylittynyt. 
 
-## Virheet 4xx
-Virheilmoitus 4xx tarkoittaa että energiatodistusta ei lisätty järjestelmään.
+## Virheet
+Virheilmoitus 4xx tarkoittaa että energiatodistusta ei lisätty järjestelmään, koska pyynnön sisällössä on jotakin väärin. Virheilmoitus 5xx tarkoittaa taas jotakin odottamatonta virhetilannetta itse palvelussa.
 
-### Autentikaatio epäonnistuu
+### Autentikaatio epäonnistuu 401
 `HTTP/1.1 401 Unauthorized`
 
 Tämä tarkoittaa että käyttäjätunnus/salasana on väärin tai http/basic-tiedoissa on jotakin vikaa.
 
-### Virheelliset tiedot
+### Virheelliset energiatodistustiedot 400
 
