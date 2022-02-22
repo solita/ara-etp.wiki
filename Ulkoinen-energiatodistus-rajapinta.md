@@ -6,7 +6,7 @@ Rajapinnan testaus ja kokeilu pitää ensisijaisesti tehdä testiympäristössä
 
 # Rajapinta
 
-Rajapinta löytyy poluista:
+Rajapinta on versiokohtainen ja löytyy poluista:
 - /api/external/energiatodistukset/2013
 - /api/external/energiatodistukset/2018
 
@@ -15,3 +15,5 @@ Rajapinta on käytettävissä ympäristöissä:
 - Tuotanto: https://private.energiatodistusrekisteri.fi
 
 Tunnistusmenetelmä (autentikaatio) on [http/basic](https://en.wikipedia.org/wiki/Basic_access_authentication). Käyttäjätunnus on laatijan sähköpostiosoite ja salasana laatijan määrittämä tiedonsiirron salasana. Nämä tiedot löytyvät laatijan omista tiedoista. 
+
+Jokaisella energiatodistusversiolla on oma tietosisältö:
