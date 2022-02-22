@@ -70,7 +70,7 @@ HTTP/1.1 201 Created
 Location: /api/external/energiatodistukset/2018/id
 {"id":id,"warnings":[]}
 ```
-jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisältää varoituksia jos joidenkin lukuarvojen varoituksen raja-arvot on ylittynyt. Esimerkki varoituksesta:
+jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisältää varoituksia jos joidenkin lukuarvojen varoituksen raja-arvot on ylittynyt. Esimerkki vastauksesta jossa on varoitus:
 ```
 {"id":11,"warnings":[{"property":"lahtotiedot.ilmanvaihto.paaiv.sfp","value":5,"min":0,"max":2.5}]}
 ```
