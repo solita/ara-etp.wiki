@@ -24,20 +24,21 @@ Jokaisella energiatodistusversiolla on oma tietosisältö (skeemat):
 
 ## Skeeman tulkinta
 
-Skeema määrittää energiatodistuksen json-muotoisen aineiston rakenteen. Skeemassa attribuutin tyyppi on merkitty muodossa:
+Skeema on kehitetty pelkästään tätä käyttötarkoitusta varten. Skeema määrittää suoraan energiatodistuksen json-muotoisen aineiston rakenteen. Jos attribuutin arvo on objekti tai vektori niin se on skeemassa objekti tai vektori. Jos taas arvo on perustietotyyppi niin se on määritetty muodossa:
 
-`Tyyppi [Tarkenne] [?]`
+`"Tyyppi [Tarkenne] [?]"`
 
-Tyyppi määrittää json perustietotyypin:
+Tyyppi määrittää json-perustietotyypin:
 * Integer: kokonaisluku esim. `1`
 * Number: desimaaliluku esim. `1.1`
 * String: merkkijono esim. `"test"`
 * Boolean: true/false esim. `true`
 
 Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
-* String [min, max]
+* String [min, max] - Merkkijono, jonka pituus on välillä min, max
+* Number [min, max] - Desimaaliluku, jonka arvo on välillä min, max
 
-Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai avaimen voi jätttää kokonaan pois. Rajapinnan käyttäjä voi itse päättää miten haluaa toimia.
+Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai avaimen voi jättää kokonaan pois.
 
 # Vastaus
 
