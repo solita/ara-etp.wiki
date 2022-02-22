@@ -20,4 +20,4 @@ Käyttäjätunnistus perustuu [http/basic](https://en.wikipedia.org/wiki/Basic_a
 
 Jokaisella energiatodistusversiolla on oma tietosisältö:
 - 2013:
-- 2018: 
+- [2018](https://github.com/solita/etp-core/wiki/Energiatodistus-2018) 
