@@ -22,7 +22,7 @@ Jokaisella energiatodistusversiolla on oma tietosisältö (skeemat):
 - 2013
 - [2018](https://github.com/solita/etp-core/wiki/Energiatodistus-2018) 
 
-## Skeeman merkitys
+## Skeeman rakenne
 
 Skeema on kehitetty pelkästään tätä käyttötarkoitusta varten. Skeema määrittää suoraan energiatodistuksen json-muotoisen aineiston rakenteen: jos attribuutin arvo on objekti tai vektori niin se on skeemassa objekti tai vektori. Jos taas arvo on perustietotyyppi niin se on määritetty muodossa:
 
