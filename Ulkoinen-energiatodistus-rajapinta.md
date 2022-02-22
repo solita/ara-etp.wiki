@@ -71,7 +71,7 @@ jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisä
 Vastauksen status **4xx** tarkoittaa että energiatodistusta ei lisätty järjestelmään, koska pyynnön sisällössä on jotakin väärin. 
 Status **5xx** tarkoittaa taas jotakin odottamatonta virhetilannetta itse palvelussa.
 
-### Autentikaatio epäonnistuu 401
+### Tunnistautuminen epäonnistui 401
 `HTTP/1.1 401 Unauthorized`
 
 Tämä tarkoittaa että käyttäjätunnus/salasana on väärin tai http/basic-tiedoissa on jotakin muuta vikaa.
