@@ -29,9 +29,9 @@ Skeema määrittää energiatodistuksen json-muotoisen aineiston rakenteen. Skee
 `Tyyppi [Tarkenne] [?]`
 
 Tyyppi määrittää json perustietotyypin:
-* Integer: kokonaisluku
-* Number: desimaaliluku
-* String: merkkijono
+* Integer: kokonaisluku esim. 1
+* Number: desimaaliluku esim. 1.1
+* String: merkkijono esim. "test"
 * Boolean: true/false
 
 Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
