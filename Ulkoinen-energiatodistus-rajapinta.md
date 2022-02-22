@@ -44,6 +44,9 @@ Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin 
 Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytetään numeromuotoista tunnistetta. Tiedon tyyppi on muotoa: `Integer *Id`. Näiden luokittelujen kuvaukset ja tunnisteiden merkitys on saatavilla julkisesta rajapinnasta:
 * KieliId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kielisyys
 * LaatimisvaiheId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/laatimisvaiheet
+* IlmanvaihtotyyppiId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/ilmanvaihtotyyppi
+* LammitusmuotoId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/lammitysmuoto
+* LammonjakoId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/lammonjako
 
 ## Palvelun vastaus
 
