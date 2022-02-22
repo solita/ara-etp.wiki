@@ -16,9 +16,9 @@
     "kayttotarkoitus": "String?",
     "keskeiset-suositukset-fi": "String [1, 2500]?",
     "keskeiset-suositukset-sv": "String [1, 2500]?",
-    "kieli": "Integer?",
+    "kieli": "Integer KieliId?",
     "kiinteistotunnus": "String [1, 75]?",
-    "laatimisvaihe": "Integer?",
+    "laatimisvaihe": "Integer LaatimisvaiheId?",
     "nimi": "String [1, 75]?",
     "nimi-fi": "String [1, 75]?",
     "nimi-sv": "String [1, 75]?",
@@ -110,7 +110,7 @@
         "tulo": "Number [0, max]?"
       },
       "tuloilma-lampotila": "Number [0, max]?",
-      "tyyppi-id": "Integer?"
+      "tyyppi-id": "Integer IlmanvaihtotyyppiId?"
     },
     "jaahdytysjarjestelma": {
       "jaahdytyskauden-painotettu-kylmakerroin": "Number [0, max]?"
@@ -130,17 +130,17 @@
         "tuoton-hyotysuhde": "Number [0, max]?"
       },
       "lammitysmuoto-1": {
-        "id": "Integer?",
+        "id": "Integer LammitusmuotoId?",
         "kuvaus-fi": "String [1, 75]?",
         "kuvaus-sv": "String [1, 75]?"
       },
       "lammitysmuoto-2": {
-        "id": "Integer?",
+        "id": "Integer LammitusmuotoId?",
         "kuvaus-fi": "String [1, 75]?",
         "kuvaus-sv": "String [1, 75]?"
       },
       "lammonjako": {
-        "id": "Integer?",
+        "id": "Integer LammonjakoId?",
         "kuvaus-fi": "String [1, 75]?",
         "kuvaus-sv": "String [1, 75]?"
       },
