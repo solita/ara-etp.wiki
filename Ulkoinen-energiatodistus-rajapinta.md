@@ -12,7 +12,7 @@ Rajapinta on versiokohtainen ja löytyy poluista:
 
 Rajapinta on käytettävissä ympäristöissä:
 - Testi: https://private.testi.energiatodistusrekisteri.fi (kehitys ja testaus)
-- Tuotanto: https://private.energiatodistusrekisteri.fi
+- Tuotanto: https://private.energiatodistusrekisteri.fi (vain tuotantokäyttö)
 
 Energiatodistus lähetetään http/post rajapintaan pyyntönä ja tiedot on json-muodossa (utf-8).
 
