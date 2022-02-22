@@ -19,7 +19,7 @@ Energiatodistus lähetetään palveluun [https/post](https://en.wikipedia.org/wi
 Käyttäjätunnistus perustuu [http/basic](https://en.wikipedia.org/wiki/Basic_access_authentication)-menetelmään. Käyttäjätunnus on laatijan sähköpostiosoite ja salasana laatijan määrittämä tiedonsiirron salasana. Nämä tiedot löytyvät laatijan omista tiedoista. 
 
 Jokaisella energiatodistusversiolla on oma tietosisältö (skeemat):
-- 2013:
+- 2013
 - [2018](https://github.com/solita/etp-core/wiki/Energiatodistus-2018) 
 
 ## Skeeman tulkinta
