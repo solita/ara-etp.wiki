@@ -40,6 +40,10 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin voi jättää kokonaan pois.
 
+## Luokittelut
+Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Tiedon tyyppi on muotoa: `Integer *Id`. Näiden luokittelujen sisältö on saatavilla julkisesta rajapinnasta:
+* KieliId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kielisyys
+
 ## Palvelun vastaus
 
 Jos energiatodistuksen luonti onnistuu niin järjestelmä vastaa:
