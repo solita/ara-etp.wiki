@@ -56,7 +56,7 @@ Virheilmoitus 4xx tarkoittaa että energiatodistusta ei lisätty järjestelmää
 ### Autentikaatio epäonnistuu 401
 `HTTP/1.1 401 Unauthorized`
 
-Tämä tarkoittaa että käyttäjätunnus/salasana on väärin tai http/basic-tiedoissa on jotakin vikaa.
+Tämä tarkoittaa että käyttäjätunnus/salasana on väärin tai http/basic-tiedoissa on jotakin muuta vikaa.
 
 ### Virheelliset energiatodistustiedot 400
 
