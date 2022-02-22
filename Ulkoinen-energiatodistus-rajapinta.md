@@ -49,6 +49,10 @@ Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytet
 * LammonjakoId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/lammonjako
 
 ## Viitteet muuhun tietoon
+Energiatodistuksen tiedoissa on viitteitä myös muuhun rekisterin tietoon:
+* YritysId - laskutettavan yrityksen tunnus
+* LaskutusosoiteId - laskutusosoitteen tunnus, joka on joko laskutettavan yrityksen tunnus tai -1 joka tarkoittaa henkilökohtaista laskutusta.
+* EnergiatodistusId - korvattavan energiatodistuksen tunnus
 
 ## Palvelun vastaus
 
