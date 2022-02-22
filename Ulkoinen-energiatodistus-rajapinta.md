@@ -48,6 +48,8 @@ Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytet
 * LammitusmuotoId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/lammitysmuoto
 * LammonjakoId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/lammonjako
 
+## Viitteet muuhun perustietoon
+
 ## Palvelun vastaus
 
 Jos energiatodistuksen luonti onnistuu niin järjestelmä vastaa:
