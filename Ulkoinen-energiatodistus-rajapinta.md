@@ -40,7 +40,7 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin voi jättää kokonaan pois.
 
-# Palvelun vastaus
+## Palvelun vastaus
 
 Jos energiatodistuksen luonti onnistuu niin järjestelmä vastaa:
 ```
