@@ -69,3 +69,8 @@ Tämä tarkoittaa että käyttäjätunnus/salasana on väärin tai http/basic-ti
 
 ### Virheelliset energiatodistustiedot 400
 
+Energiatodistuksen tiedosta tarkistetaan ensin vastaako tiedot skeemaa ja tämän jälkeen tarkistetaan muut mahdolliset virheet. Virhevastaus on muotoa:
+
+```
+HTTP/1.1 400 Bad Request
+```
