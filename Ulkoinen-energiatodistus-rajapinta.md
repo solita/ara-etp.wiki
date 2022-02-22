@@ -42,6 +42,12 @@ Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin 
 
 # Vastaus
 
+Jos energiatodistuksen luonti onnistuu niin järjestelmä vastaa:
+```
+HTTP/1.1 201 Created
+Location: /api/external/energiatodistukset/2018/id
+```
+jossa id on uuden energiatodistus luonnoksen tunnus.
 ## Virheet
 
 Jos 
