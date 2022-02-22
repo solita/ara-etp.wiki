@@ -40,16 +40,17 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin voi jättää kokonaan pois.
 
-# Vastaus
+# Palvelun vastaus
 
 Jos energiatodistuksen luonti onnistuu niin järjestelmä vastaa:
 ```
 HTTP/1.1 201 Created
 Location: /api/external/energiatodistukset/2018/id
+{"id":id,"warnings":[]}
 ```
-jossa id on uuden energiatodistus luonnoksen tunnus.
+jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisältää varoituksia jos joidenkin lukuarvojen varoituksen raja-arvot on ylittynyt. 
+
 ## Virheet
 
 Jos 
 
-## Varoitukset
