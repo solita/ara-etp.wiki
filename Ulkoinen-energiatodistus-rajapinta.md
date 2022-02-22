@@ -14,6 +14,8 @@ Rajapinta on käytettävissä ympäristöissä:
 - Testi: https://private.testi.energiatodistusrekisteri.fi (kehitys ja testaus)
 - Tuotanto: https://private.energiatodistusrekisteri.fi
 
-Tunnistusmenetelmä (autentikaatio) on [http/basic](https://en.wikipedia.org/wiki/Basic_access_authentication). Käyttäjätunnus on laatijan sähköpostiosoite ja salasana laatijan määrittämä tiedonsiirron salasana. Nämä tiedot löytyvät laatijan omista tiedoista. 
+Energiatodistus lähetetään http/post rajapintaan pyyntönä ja tiedot on json-muodossa (utf-8).
+
+Käyttäjän tunnistus perustuu [http/basic](https://en.wikipedia.org/wiki/Basic_access_authentication)-menetelmään. Käyttäjätunnus on laatijan sähköpostiosoite ja salasana laatijan määrittämä tiedonsiirron salasana. Nämä tiedot löytyvät laatijan omista tiedoista. 
 
 Jokaisella energiatodistusversiolla on oma tietosisältö:
