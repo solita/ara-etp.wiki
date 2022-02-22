@@ -38,7 +38,7 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
 * String [min, max] - Merkkijono, jonka pituus on välillä min, max
 * Number [min, max] - Desimaaliluku, jonka arvo on välillä min, max
 
-Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai avaimen voi jättää kokonaan pois.
+Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin voi jättää kokonaan pois.
 
 # Vastaus
 
