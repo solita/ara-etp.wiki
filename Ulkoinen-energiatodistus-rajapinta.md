@@ -18,10 +18,31 @@ Energiatodistus lähetetään rajapintaan [https/post](https://en.wikipedia.org/
 
 Käyttäjätunnistus perustuu [http/basic](https://en.wikipedia.org/wiki/Basic_access_authentication)-menetelmään. Käyttäjätunnus on laatijan sähköpostiosoite ja salasana laatijan määrittämä tiedonsiirron salasana. Nämä tiedot löytyvät laatijan omista tiedoista. 
 
-Jokaisella energiatodistusversiolla on oma tietosisältö:
+Jokaisella energiatodistusversiolla on oma tietosisältö (skeemat):
 - 2013:
 - [2018](https://github.com/solita/etp-core/wiki/Energiatodistus-2018) 
 
-# Virheet
+## Skeeman tulkinta
 
-# Varoitukset
+Skeema määrittää energiatodistuksen json-muotoisen aineiston rakenteen. Skeemassa attribuutin tyyppi on merkitty muodossa:
+
+`Tyyppi [Tarkenne] [?]`
+
+Tyyppi määrittää json perustietotyypin:
+* Integer: kokonaisluku
+* Number: desimaaliluku
+* String: merkkijono
+* Boolean: true/false
+
+Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
+* String [min, max]
+
+Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai avaimen voi jätttää kokonaan pois. Rajapinnan käyttäjä voi itse päättää miten haluaa toimia.
+
+# Vastaus
+
+## Virheet
+
+Jos 
+
+## Varoitukset
