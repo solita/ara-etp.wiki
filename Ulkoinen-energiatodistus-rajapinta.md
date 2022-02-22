@@ -26,7 +26,7 @@ Jokaisella energiatodistusversiolla on oma tietosisältö (skeemat):
 
 Skeema on kehitetty pelkästään tätä käyttötarkoitusta varten. Skeema määrittää suoraan energiatodistuksen json-muotoisen aineiston rakenteen. Jos attribuutin arvo on objekti tai vektori niin se on skeemassa objekti tai vektori. Jos taas arvo on perustietotyyppi niin se on määritetty muodossa:
 
-`"Tyyppi [Tarkenne] [?]"`
+`"Tyyppi [Tarkenne] [?]"` esim. `"String [1, 6300]?"`
 
 Tyyppi määrittää json-perustietotyypin:
 * Integer: kokonaisluku esim. `1`
