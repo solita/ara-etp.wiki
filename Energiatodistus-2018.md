@@ -343,10 +343,6 @@
         }
       ]
     },
-    "lisatietoja-fi": "String [1, 500]?",
-    "lisatietoja-sv": "String [1, 500]?",
-    "suositukset-fi": "String [1, 1500]?",
-    "suositukset-sv": "String [1, 1500]?",
     "valaistus-muut": {
       "teksti-fi": "String [1, 1000]?",
       "teksti-sv": "String [1, 1000]?",
@@ -374,7 +370,11 @@
           "sahko": "Number?"
         }
       ]
-    }
+    },
+    "lisatietoja-fi": "String [1, 500]?",
+    "lisatietoja-sv": "String [1, 500]?",
+    "suositukset-fi": "String [1, 1500]?",
+    "suositukset-sv": "String [1, 1500]?"
   }
 }
 ```
