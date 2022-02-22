@@ -9,7 +9,7 @@
   "lisamerkintoja-sv": "String [1, 6300]?",
 
   "perustiedot": {
-    "havainnointikaynti": "LocalDate?",
+    "havainnointikaynti": "String LocalDate?",
     "julkinen-rakennus": "Boolean",
     "katuosoite-fi": "String [1, 75]?",
     "katuosoite-sv": "String [1, 75]?",
