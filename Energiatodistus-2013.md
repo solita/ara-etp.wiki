@@ -1,4 +1,4 @@
-```
+```json
 {
   "laskuriviviite": "String [1, 6300]?",
   "laskutettava-yritys-id": "Integer YritysId?",
