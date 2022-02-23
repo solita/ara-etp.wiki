@@ -101,3 +101,7 @@ HTTP/1.1 400 Bad Request
 Virheen muut tiedot riippuvat virheen tyypistä.
 
 Virhetyypit ja virheiden tietosisältö:
+
+| Tyyppi | Sisältö |
+| --- | --- |
+| baz | bim |
