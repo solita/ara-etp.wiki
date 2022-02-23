@@ -76,7 +76,8 @@ jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisä
 ```
 
 ## Virheet
-Vastauksen status **4xx** tarkoittaa että energiatodistusta ei lisätty järjestelmään, koska pyynnön sisällössä on jotakin väärin. 
+Virhetilanteessa 4xx tai 5xx energiatodistusta ei tallenneta.
+Vastauksen status **4xx** tarkoittaa että pyynnön sisällössä on jotakin väärin. 
 Status **5xx** tarkoittaa taas jotakin odottamatonta virhetilannetta itse palvelussa.
 
 ### Tunnistautuminen epäonnistui 401
