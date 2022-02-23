@@ -44,7 +44,7 @@ Tyyppi määrittää json-perustietotyypin:
 Tarkenteella rajoitetaan edelleen mahdollista sisältöä
 * String [min, max] - Merkkijono, jonka pituus on välillä min, max 
 * Number [min, max] - Desimaaliluku, jonka arvo on välillä min, max (max = 9999999999)
-* * Skeemassa olevien staattisten raja-arvojen lisäksi numeroarvoon voi liittyä dynaamiset virhe- ja varoitusraja-arvot
+  * Skeemassa olevien staattisten raja-arvojen lisäksi numeroarvoon voi liittyä dynaamiset virhe- ja varoitusraja-arvot
 * Integer EntityId - Numeromuotoinen viite johonkin toiseen käsitteeseen esim. `Integer YritysId`
 * String LocalDate - [ISO 8601 päivämäärä](https://en.wikipedia.org/wiki/ISO_8601) - YYYY-MM-DD
 * Int Year - vuosiluku
