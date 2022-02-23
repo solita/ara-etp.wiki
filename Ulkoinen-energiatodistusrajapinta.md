@@ -63,10 +63,10 @@ Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytet
 ### Käyttötarkoitus
 
 Käyttötarkoituksen kuvaamiseen on kaksitasoinen versiokohtainen luokittelu:
-* Käyttötarkoitusluokat: 
+1. Käyttötarkoitusluokat: 
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusluokat/2018
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusluokat/2013
-* Käyttötarkoitusalaluokat: 
+2. Käyttötarkoitusalaluokat: 
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusalaluokat/2018
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusalaluokat/2013
 
