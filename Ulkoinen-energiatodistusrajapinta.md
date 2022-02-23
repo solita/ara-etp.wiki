@@ -77,7 +77,7 @@ Energiatodistuksen käyttötarkoitus kuvataan määrittämällä mihin alakäytt
 ```
 
 ## Viitteet muuhun tietoon
-Energiatodistuksen tiedoissa on viitteitä myös muuhun rekisterin tietoon:
+Energiatodistuksen tiedoissa on viitteitä muuhun rekisterissä olevaan tietoon:
 * `Integer YritysId` - laskutettavan yrityksen tunnus
 * `Integer LaskutusosoiteId` - laskutusosoitteen tunnus, joka on joko laskutettavan yrityksen tunnus tai -1 joka tarkoittaa henkilökohtaista laskutusta.
 * `Integer EnergiatodistusId` - korvattavan energiatodistuksen tunnus
