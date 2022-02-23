@@ -120,7 +120,7 @@ Virhetyypit ja virheiden tietosisältö:
 
 | Tyyppi | Kuvaus | Sisältö |
 | --- | --- | --- |
-| reitit.coercion/request-coercion | Tiedon rakenne tai sisältö ei vastaa skeemaa. On suositeltavaa toteuttaa laskentaohjelmisto niin että laatija ei voi syöttää tietoa joka ei ole skeeman mukaista. | **errors**: kuvaus virheestä, **value**: lähetetyt tiedot, **schema**: tiedon skeema |
+| reitit.coercion/request-coercion | Tiedon rakenne tai sisältö ei vastaa skeemaa. On suositeltavaa toteuttaa laskentaohjelmisto niin että laatija ei voi syöttää tietoa joka ei ole skeeman mukaista. | **errors**: kuvaus virheestä, **value**: lähetetyt tiedot, **schema**: tiedon skeema, joka on määritetty sisäisessä koneluettavassa muodossa |
 | invalid-value | Jonkun attribuutin numeroarvo rikkoo dynaamista virheraja-arvoa. Mille tahansa numeroarvolle on järjestelmässä mahdollista dynaamisesti määrittää virhe- ja varoitusraja-arvot, jotka ovat tarkemmat kuin skeemassa määritetyt yleiset raja-arvot. | TODO: tarkemmat tiedot, jotta laskentaohjelmisto voisi näyttää virheen paremmin käyttäjälle. |
 | invalid-sisainen-kuorma | Sisäisessä kuormassa on virheellisiä arvoja, joita ei voi käyttää valitulle käyttötarkoitusluokalle. | **valid-kuorma**: sallitut arvot sisäiseen kuormaan  |
 | invalid-laskutusosoite | Laskutusosoitetta ei ole olemassa tai se ei ole enää laatijan käytettävissä | |
