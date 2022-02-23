@@ -47,8 +47,8 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä
   * Skeemassa olevien staattisten raja-arvojen lisäksi numeroarvoon voi liittyä dynaamiset virhe- ja varoitusraja-arvot
 * Integer EntityId - Numeromuotoinen viite johonkin toiseen käsitteeseen esim. `Integer YritysId`
 * String LocalDate - [ISO 8601 päivämäärä](https://en.wikipedia.org/wiki/ISO_8601) - YYYY-MM-DD
-* Int Year - vuosiluku
-* String Rakennustunnus - rakennustunnus
+* Int Year - vuosiluku 0 - 9999
+* String Rakennustunnus - rakennustunnus ks. funktio: [valid-rakennustunnus?](https://github.com/solita/etp-core/blob/develop/etp-backend/src/main/clj/solita/etp/schema/common.clj)
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla tyhjä (null) tai attribuutin voi jättää kokonaan pois.
 
