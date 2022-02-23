@@ -44,6 +44,8 @@ Tyyppi määrittää json-perustietotyypin:
 Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
 * String [min, max] - Merkkijono, jonka pituus on välillä min, max
 * Number [min, max] - Desimaaliluku, jonka arvo on välillä min, max
+* Integer EntityId - Numeromuotoinen viite toiseen käsitteeseen esim. `Integer YritysId`
+* String LocalDate - [ISO 8601 päivämäärä](https://en.wikipedia.org/wiki/ISO_8601) - YYYY-MM-DD
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin voi jättää kokonaan pois.
 
