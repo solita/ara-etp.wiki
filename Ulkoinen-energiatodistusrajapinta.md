@@ -60,6 +60,16 @@ Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytet
 * LammitusmuotoId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/lammitysmuoto
 * LammonjakoId - https://energiatodistusrekisteri.fi/api/public/energiatodistukset/lammonjako
 
+### Käyttötarkoitus
+
+Käyttötarkoituksen määrittämiseen on kaksitasoinen versiokohtainen luokittelu:
+* Käyttötarkoitusluokat: 
+** https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusluokat/2018
+** https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusluokat/2013
+* Käyttötarkoitusalaluokat: 
+** https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusalaluokat/2018
+** https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusalaluokat/2013
+
 ## Viitteet muuhun tietoon
 Energiatodistuksen tiedoissa on viitteitä myös muuhun rekisterin tietoon:
 * `Integer YritysId` - laskutettavan yrityksen tunnus
