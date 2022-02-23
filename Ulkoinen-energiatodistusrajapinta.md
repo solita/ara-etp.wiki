@@ -41,11 +41,13 @@ Tyyppi määrittää json-perustietotyypin:
 * String: merkkijono esim. `"test"`
 * Boolean: true/false esim. `true`
 
-Tarkenteella rajoitetaan edelleen mahdollista sisältöä esimerkiksi
-* String [min, max] - Merkkijono, jonka pituus on välillä min, max
-* Number [min, max] - Desimaaliluku, jonka arvo on välillä min, max
-* Integer EntityId - Numeromuotoinen viite toiseen käsitteeseen esim. `Integer YritysId`
+Tarkenteella rajoitetaan edelleen mahdollista sisältöä
+* String [min, max] - Merkkijono, jonka pituus on välillä min, max 
+* Number [min, max] - Desimaaliluku, jonka arvo on välillä min, max (max = 9999999999)
+* Integer EntityId - Numeromuotoinen viite johonkin toiseen käsitteeseen esim. `Integer YritysId`
 * String LocalDate - [ISO 8601 päivämäärä](https://en.wikipedia.org/wiki/ISO_8601) - YYYY-MM-DD
+* Int Year - vuosiluku
+* String Rakennustunnus - rakennustunnus
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin voi jättää kokonaan pois.
 
