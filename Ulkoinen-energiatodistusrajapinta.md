@@ -66,9 +66,9 @@ Käyttötarkoituksen kuvaamiseen on kaksitasoinen versiokohtainen luokittelu:
 1. Käyttötarkoitusluokat: 
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusluokat/2018
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusluokat/2013
-2. Käyttötarkoitusalaluokat: 
-  * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusalaluokat/2018
-  * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/kayttotarkoitusalaluokat/2013
+2. Alakäyttötarkoitusluokat: 
+  * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/alakayttotarkoitusluokat/2018
+  * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/alakayttotarkoitusluokat/2013
 
 Energiatodistuksen käyttötarkoitus kuvataan määrittämällä mihin alakäyttötarkoitukseen energiatodistus kuuluu.
 
