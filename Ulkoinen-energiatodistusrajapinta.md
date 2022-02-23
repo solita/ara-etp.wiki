@@ -109,5 +109,5 @@ Virhetyypit ja virheiden tietosisältö:
 | invalid-sisainen-kuorma | Sisäisessä kuormassa on virheellisiä arvoja, joita ei voi käyttää valitulle käyttötarkoitusluokalle. | **valid-kuorma**: sallitut arvot sisäiseen kuormaan  |
 | invalid-laskutusosoite | Laskutusosoitetta ei ole olemassa tai se ei ole enää laatijan käytettävissä | |
 | invalid-replace | Korvattu energiatodistus tieto on virheellinen | |
-| foreign-key-violation | Jotakin tunnistetta vastaavaa tieto ei ole olemassa | |
+| foreign-key-violation | Jotakin tunnistetta vastaavaa tietoa ei ole olemassa | |
 
