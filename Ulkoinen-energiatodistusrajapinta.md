@@ -73,7 +73,7 @@ Käyttötarkoituksen kuvaamiseen on kaksitasoinen versiokohtainen luokittelu:
 Energiatodistuksen käyttötarkoitus kuvataan määrittämällä mihin alakäyttötarkoitukseen energiatodistus kuuluu:
 
 ```
-{ perustiedot: { kayttotarkoitus: String AlakayttotarkoitusId }}
+{ perustiedot: { kayttotarkoitus: String AlakayttotarkoitusluokkaId }}
 ```
 
 ## Viitteet muuhun tietoon
