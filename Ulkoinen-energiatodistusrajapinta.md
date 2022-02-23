@@ -102,6 +102,7 @@ Virheen muut tiedot riippuvat virheen tyypistä.
 
 Virhetyypit ja virheiden tietosisältö:
 
-| Tyyppi | Sisältö |
-| --- | --- |
-| baz | bim |
+| Tyyppi | Kuvaus | Sisältö |
+| --- | --- | --- |
+| reitit.coercion/request-coercion | Tiedon muoto ei vastaa skeemaa. | errors: kuvaus virheestä, value: lähetetyt tiedot |
+
