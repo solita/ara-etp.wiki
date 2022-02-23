@@ -70,7 +70,11 @@ Käyttötarkoituksen kuvaamiseen on kaksitasoinen versiokohtainen luokittelu:
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/alakayttotarkoitusluokat/2018
   * https://energiatodistusrekisteri.fi/api/public/energiatodistukset/alakayttotarkoitusluokat/2013
 
-Energiatodistuksen käyttötarkoitus kuvataan määrittämällä mihin alakäyttötarkoitukseen energiatodistus kuuluu.
+Energiatodistuksen käyttötarkoitus kuvataan määrittämällä mihin alakäyttötarkoitukseen energiatodistus kuuluu:
+
+```
+{ perustiedot: { kayttotarkoitus: String AlakayttotarkoitusId }}
+```
 
 ## Viitteet muuhun tietoon
 Energiatodistuksen tiedoissa on viitteitä myös muuhun rekisterin tietoon:
