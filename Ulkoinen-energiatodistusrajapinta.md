@@ -104,5 +104,7 @@ Virhetyypit ja virheiden tietosisältö:
 
 | Tyyppi | Kuvaus | Sisältö |
 | --- | --- | --- |
-| reitit.coercion/request-coercion | Tiedon muoto ei vastaa skeemaa. | errors: kuvaus virheestä, value: lähetetyt tiedot |
+| reitit.coercion/request-coercion | Tiedon rakenne tai sisältö ei vastaa skeemaa. | **errors**: kuvaus virheestä, **value**: lähetetyt tiedot, **schema**: tiedon skeema |
+| invalid-value | Jonkun attribuutin numeroarvo rikkoo dynaamista virheraja-arvoa. | |
+| invalid-sisainen-kuorma | Sisäisessä kuormassa on virheellisiä arvoja. | |
 
