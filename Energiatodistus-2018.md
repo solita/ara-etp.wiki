@@ -13,7 +13,7 @@
     "julkinen-rakennus": "Boolean",
     "katuosoite-fi": "String [1, 75]?",
     "katuosoite-sv": "String [1, 75]?",
-    "kayttotarkoitus": "String?",
+    "kayttotarkoitus": "String KayttotarkoitusalaluokkaId?",
     "keskeiset-suositukset-fi": "String [1, 2500]?",
     "keskeiset-suositukset-sv": "String [1, 2500]?",
     "kieli": "Integer KieliId?",
