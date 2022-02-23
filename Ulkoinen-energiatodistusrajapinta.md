@@ -49,7 +49,7 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä
 * Int Year - vuosiluku
 * String Rakennustunnus - rakennustunnus
 
-Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla null tai attribuutin voi jättää kokonaan pois.
+Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla tyhjä (null) tai attribuutin voi jättää kokonaan pois.
 
 ## Luokittelut
 Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytetään numeromuotoista tunnistetta. Tiedon tyyppi on muotoa: `Integer *Id`. Näiden luokittelujen kuvaukset ja tunnisteiden merkitys on saatavilla julkisesta rajapinnasta:
