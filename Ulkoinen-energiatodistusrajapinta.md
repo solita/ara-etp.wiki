@@ -48,7 +48,7 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä
 * Integer EntityId - Numeromuotoinen viite johonkin toiseen käsitteeseen esim. `Integer YritysId`
 * String LocalDate - [ISO 8601 päivämäärä](https://en.wikipedia.org/wiki/ISO_8601) - YYYY-MM-DD
 * Int Year - vuosiluku 0 - 9999
-* String Rakennustunnus - rakennustunnus ks. funktio: [valid-rakennustunnus?](https://github.com/solita/etp-core/blob/develop/etp-backend/src/main/clj/solita/etp/schema/common.clj)
+* String Rakennustunnus - rakennustunnus ks. funktio: [valid-rakennustunnus?](https://github.com/solita/etp-core/blob/develop/etp-backend/src/main/clj/solita/etp/schema/common.clj#L172)
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla tyhjä (null) tai attribuutin voi jättää kokonaan pois.
 
