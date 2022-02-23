@@ -50,7 +50,7 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä
 * Int Year - vuosiluku 0 - 9999
 * String Rakennustunnus - rakennustunnus ks. funktio: [valid-rakennustunnus?](https://github.com/solita/etp-core/blob/develop/etp-backend/src/main/clj/solita/etp/schema/common.clj#L172)
 
-Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla tyhjä (null) tai attribuutin voi jättää kokonaan pois.
+Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla tyhjä (null) tai attribuutin voi jättää kokonaan pois. Jos lopussa ei ole kysymysmerkkiä, niin arvo on pakollinen.
 
 ## Luokittelut
 Energiatodistuksen tiedoissa on viitteitä luokittelutietoon. Viitteenä käytetään numeromuotoista tunnistetta. Tiedon tyyppi on muotoa: `Integer *Id`. Näiden luokittelujen kuvaukset ja tunnisteiden merkitys on saatavilla julkisesta rajapinnasta:
