@@ -107,4 +107,7 @@ Virhetyypit ja virheiden tietosisältö:
 | reitit.coercion/request-coercion | Tiedon rakenne tai sisältö ei vastaa skeemaa. | **errors**: kuvaus virheestä, **value**: lähetetyt tiedot, **schema**: tiedon skeema |
 | invalid-value | Jonkun attribuutin numeroarvo rikkoo dynaamista virheraja-arvoa. | TODO: tässä virheessä voisi olla tarkemmat tiedot |
 | invalid-sisainen-kuorma | Sisäisessä kuormassa on virheellisiä arvoja. | |
+| invalid-laskutusosoite | Laskutusosoitetta ei ole olemassa tai se ei ole enää laatijan käytettävissä | |
+| invalid-replace | Korvattu energiatodistus tieto on virheellinen | |
+| foreign-key-violation | Jotakin tunnistetta vastaavaa tieto ei ole olemassa | |
 
