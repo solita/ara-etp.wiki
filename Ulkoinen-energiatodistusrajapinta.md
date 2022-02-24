@@ -125,5 +125,18 @@ Virhetyypit ja virheiden tietosisältö:
 | invalid-sisainen-kuorma | Sisäisessä kuormassa on virheellisiä arvoja, joita ei voi käyttää valitulle käyttötarkoitusluokalle. | **valid-kuorma**: sallitut arvot sisäiseen kuormaan  |
 | invalid-laskutusosoite | Laskutusosoitetta ei ole olemassa tai se ei ole enää laatijan käytettävissä | |
 | invalid-replace | Korvattu energiatodistus tieto on virheellinen | TODO: tarkemmat tiedot, jotta laskentaohjelmisto voisi näyttää virheen paremmin käyttäjälle. |
-| foreign-key-violation | Jotakin tunnistetta vastaavaa tietoa ei ole olemassa | TODO: tarkemmat tiedot, jotta laskentaohjelmisto voisi näyttää virheen paremmin käyttäjälle. |
+| foreign-key-violation | Jotakin tunnistetta vastaavaa tietoa ei ole olemassa | **constraint**: Tämä kenttä sisältää tiedon mikä tunniste on virheellinen. Arvot ja niitä vastaavat energiatodistuksen kentät: 
+energiatodistus_korvattu_energiatodistus_id_fkey: korvattu-energiatodistus-id
+energiatodistus_laskutettava_yritys_id_fkey
+energiatodistus_lt$ilmanvaihto$tyyppi_id_fkey
+energiatodistus_lt$lammitys$lammitysmuoto_1$id_fkey
+energiatodistus_lt$lammitys$lammitysmuoto_2$id_fkey
+energiatodistus_lt$lammitys$lammonjako$id_fkey
+energiatodistus_pt$kayttotarkoitus_versio_fkey
+energiatodistus_pt$kieli_fkey
+energiatodistus_pt$laatimisvaihe_fkey
+energiatodistus_pt$postinumero_fkey
+|
+
+
 
