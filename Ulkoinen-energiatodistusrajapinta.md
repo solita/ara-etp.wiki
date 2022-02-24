@@ -95,7 +95,7 @@ jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisä
 ```
 {"id":11,"warnings":[{"property":"lahtotiedot.ilmanvaihto.paaiv.sfp","value":5,"min":0,"max":2.5}]}
 ```
-
+### Varoitus
 Varoituksia voi olla listassa n kpl. Varoituksen tiedot:
 * **property**: polku ko. tietoon energiatodistusaineistossa
 * **value**: annettu virheellinen arvo
