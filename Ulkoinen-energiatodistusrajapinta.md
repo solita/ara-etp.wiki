@@ -119,7 +119,7 @@ Energiatodistuksen tiedosta tarkistetaan ensin vastaako tiedot skeemaa ja tämä
 HTTP/1.1 400 Bad Request
 { "type": "NNN" }
 ```
-Virheen muut tiedot riippuvat virheen tyypistä.
+Virheen muut tiedot riippuvat virheen tyypistä. Virheen **message**-kenttä on tarkoitettu sovelluskehittäjillä vian selvittämiseen.
 
 Virhetyypit ja virheiden tietosisältö:
 
