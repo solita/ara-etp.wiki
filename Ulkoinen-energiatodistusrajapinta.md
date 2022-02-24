@@ -99,7 +99,7 @@ jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisä
 Varoituksia voi olla listassa n kpl. Varoituksen tiedot:
 * **property**: polku ko. tietoon energiatodistusaineistossa
 * **value**: annettu virheellinen arvo
-* **min**, **max**: sallitut arvot ko. tiedolle
+* **min**, **max**: sallitut arvot on välillä min - max
 
 ## Virheet
 Virhetilanteessa **4xx** tai **5xx** energiatodistusta ei tallenneta.
