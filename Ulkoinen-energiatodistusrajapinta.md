@@ -118,7 +118,7 @@ Energiatodistuksen tiedosta tarkistetaan ensin vastaako tiedot skeemaa ja tämä
 
 ```
 HTTP/1.1 400 Bad Request
-{ "type": "NNN" }
+{ "type": "NNN", "message": "XXX"}
 ```
 Virheen muut tiedot riippuvat virheen tyypistä. Virheen **message**-kenttä on tarkoitettu sovelluskehittäjillä vian selvittämiseen.
 
@@ -127,7 +127,7 @@ Virhetyypit ja virheiden tietosisältö:
 | Tyyppi | Kuvaus | Sisältö |
 | --- | --- | --- |
 | reitit.coercion/request-coercion | Tiedon rakenne tai sisältö ei vastaa skeemaa. On suositeltavaa toteuttaa laskentaohjelmisto niin että laatija ei voi syöttää tietoa joka ei ole skeeman mukaista. | **errors**: kuvaus virheestä, **value**: lähetetyt tiedot, **schema**: tiedon skeema, joka on määritetty sisäisessä koneluettavassa muodossa |
-| invalid-value | Jonkun attribuutin numeroarvo rikkoo dynaamista virheraja-arvoa. Mille tahansa numeroarvolle on järjestelmässä mahdollista dynaamisesti määrittää virhe- ja varoitusraja-arvot, jotka ovat tarkemmat kuin skeemassa määritetyt yleiset raja-arvot. | Virhe sisältää samat tiedot kuin [varoitus](https://github.com/solita/etp-core/wiki/Ulkoinen-energiatodistusrajapinta#varoitus). |
+| invalid-value | Jonkun attribuutin numeroarvo rikkoo dynaamista virheraja-arvoa. Mille tahansa numeroarvolle on järjestelmässä mahdollista dynaamisesti määrittää virhe- ja varoitusraja-arvot, jotka ovat tarkemmat kuin skeemassa määritetyt yleiset raja-arvot. | Tämä virhe sisältää samat tiedot kuin [varoitus](https://github.com/solita/etp-core/wiki/Ulkoinen-energiatodistusrajapinta#varoitus). |
 | invalid-sisainen-kuorma | Sisäisessä kuormassa on virheellisiä arvoja, joita ei voi käyttää valitulle käyttötarkoitusluokalle. | **valid-kuorma**: sallitut arvot sisäiseen kuormaan  |
 | invalid-laskutusosoite | Laskutusosoitetta ei ole olemassa tai se ei ole enää laatijan käytettävissä | |
 | invalid-replace | Korvattu energiatodistus tieto on virheellinen | TODO: tarkemmat tiedot, jotta laskentaohjelmisto voisi näyttää virheen paremmin käyttäjälle. |
