@@ -96,6 +96,11 @@ jossa id on uuden energiatodistus-luonnoksen tunnus. Onnistunut luonti voi sisä
 {"id":11,"warnings":[{"property":"lahtotiedot.ilmanvaihto.paaiv.sfp","value":5,"min":0,"max":2.5}]}
 ```
 
+Varoituksia voi olla listassa n kpl. Varoituksen tiedot:
+* **property**: polku ko. tietoon energiatodistusaineistossa
+* **value**: annettu virheellinen arvo
+* **min**, **max**: sallitut arvot ko. tiedolle
+
 ## Virheet
 Virhetilanteessa **4xx** tai **5xx** energiatodistusta ei tallenneta.
 Vastauksen status **4xx** tarkoittaa että pyynnön sisällössä on jotakin väärin. 
