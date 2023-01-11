@@ -1,0 +1,1 @@
+Energiatodistusrekisterin aineistorajapinta
