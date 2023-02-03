@@ -1,4 +1,4 @@
-ARA [Energiatodistusrekisterin](https://energiatodistusrekisteri.fi/) aineistopalvelu tarjoaa rajapinnan energiatodistusten tietojen hakemiseen koneluettavassa muodossa.
+
 
 
 # Aineiston lataaminen
@@ -28,3 +28,10 @@ curl –L \
 
 # Aineiston tulkinta
 Palvelun tuottama aineisto on CSV-muodossa niin, että kutakin energiatodistusta vastaa yksi rivi.
+
+
+[laaja-ei-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10579655/laaja-ei-henkilotietoja-sisaltava-aineisto.docx)
+[suppea-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10579656/suppea-henkilotietoja-sisaltava-aineisto.docx)
+[kenttien-valikot.xlsx](https://github.com/solita/etp-core/files/10579657/kenttien-valikot.xlsx)
+[laaja-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10579659/laaja-henkilotietoja-sisaltava-aineisto.docx)
+ARA [Energiatodistusrekisterin](https://energiatodistusrekisteri.fi/) aineistopalvelu tarjoaa rajapinnan energiatodistusten tietojen hakemiseen koneluettavassa muodossa.
