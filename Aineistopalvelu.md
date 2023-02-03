@@ -28,3 +28,9 @@ curl –L \
 
 # Aineiston tulkinta
 Palvelun tuottama aineisto on CSV-muodossa niin, että kutakin energiatodistusta vastaa yksi rivi.
+
+
+[laaja-ei-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10580073/laaja-ei-henkilotietoja-sisaltava-aineisto.docx)
+[suppea-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10580074/suppea-henkilotietoja-sisaltava-aineisto.docx)
+[kenttien-valikot.xlsx](https://github.com/solita/etp-core/files/10580075/kenttien-valikot.xlsx)
+[laaja-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10580076/laaja-henkilotietoja-sisaltava-aineisto.docx)
