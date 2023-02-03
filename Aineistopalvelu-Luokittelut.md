@@ -137,13 +137,14 @@ Lähtötiedot / Ilmanvaihto / Tyyppi-id
 |----|-----------------------------------------------------------------------|----------------------------------------------------------------------|
 |  0 | Painovoimainen ilmanvaihtojärjestelmä                                 | Självdragsventilationssystem                                         |
 |  1 | Koneellinen poistoilmanvaihtojärjestelmä                              | Maskinellt frånluftsventilationssystem                               |
-|  7 | Koneellinen poistoilmanvaihtojärjestelmä lämmöntalteenotolla          | Mekaniskt frånluftsventilationssystem med värmeåtervinning           |
 |  2 | Koneellinen tulo- ja poistoilmanvaihtojärjestelmä                     | Maskinellt till- och frånluftsventilationssystem                     |
-|  8 | Koneellinen tulo- ja poistoilmanvaihtojärjestelmä lämmöntalteenotolla | Mekaniskt till- och frånluftsventilationssystem med värmeåtervinning |
 |  3 | Poistoilmalämpöpumppu (vain käyttötarkoitusluokka 1)                  | Frånluftsvärmepump (endast användningsklass 1)                       |
 |  4 | Painovoimainen/koneellinen poisto                                     | Naturlig/maskinell frånluftsventilation                              |
 |  5 | Painovoimainen/koneellinen tulo- ja poisto                            | Naturlig/maskinell till- och frånluftsventilation                    |
 |  6 | Muu ilmanvaihtojärjestelmä                                            | Annat ventilationssystem                                             |
+|  7 | Koneellinen poistoilmanvaihtojärjestelmä lämmöntalteenotolla          | Mekaniskt frånluftsventilationssystem med värmeåtervinning           |
+|  8 | Koneellinen tulo- ja poistoilmanvaihtojärjestelmä lämmöntalteenotolla | Mekaniskt till- och frånluftsventilationssystem med värmeåtervinning |
+
 
 Lähtötiedot / Lämmitys / Lämmitysmuoto-N / Id
 
