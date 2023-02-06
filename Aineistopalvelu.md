@@ -30,9 +30,8 @@ curl –L \
 Palvelun tuottama aineisto on CSV-muodossa niin, että kutakin energiatodistusta vastaa yksi rivi. Rivien sarakejoukko riippuu
 ladatun aineiston tyypistä, ja ne on kuvattu alla olevissa dokumenteissa.
 
-- [suppea-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10580074/suppea-henkilotietoja-sisaltava-aineisto.docx)
-- [laaja-ei-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10580073/laaja-ei-henkilotietoja-sisaltava-aineisto.docx)
-- [laaja-henkilotietoja-sisaltava-aineisto.docx](https://github.com/solita/etp-core/files/10580076/laaja-henkilotietoja-sisaltava-aineisto.docx)
-- [kenttien-valikot.xlsx](https://github.com/solita/etp-core/files/10580075/kenttien-valikot.xlsx)
+- [suppea-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/10660766/suppea-henkilotietoja-sisaltava-aineisto.pdf)
+- [laaja-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/10660765/laaja-henkilotietoja-sisaltava-aineisto.pdf)
+- [laaja-ei-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/10660764/laaja-ei-henkilotietoja-sisaltava-aineisto.pdf)
 
 Lisäksi numeerisena id:na tuotettujen sarakkeiden selitteet löytyvät [Luokittelut](Aineistopalvelu-Luokittelut) -sivulta.
