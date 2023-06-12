@@ -4,7 +4,7 @@ ARA [Energiatodistusrekisterin](https://energiatodistusrekisteri.fi/) aineistopa
 # Aineiston lataaminen
 Aineistojen käyttämiseen tarvitaan Asumisen rahoitus- ja kehittämiskeskuksen (ARA) myöntämä rajapinta-avain ja rajapinnan URL. Alla olevassa esimerkissä:
 - rajapinta-avain: `eWh0ZXlzaGVua2lsb0BvcmdhbmlzYWF0aW8uZmk6YWh5MFhhaXRoYTFwbzdpdmFlM3Rob28zbWFpR2FpOE9vRGllOGhlaTdyYWhwaGV1cDU=`
-- URL: `https://example.energiatodistusrekisteri.fi/api/external/aineisto/1/energiatodistukset.csv`
+- URL: `https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv`
 
 Aineisto haetaan kahdessa vaiheessa. Ensiksi tehdään HTTPS GET -pyyntö ARAn toimittamaan URL-osoitteeseen, jossa on Authorization -headeriin merkitty arvoksi "Basic ${API_KEY}", eli esimerkin tapauksessa:
 
@@ -23,7 +23,7 @@ Esimerkin tapauksessa `curl` -työkalulla lataaminen tehtäisiin komennolla
 ```bash
 curl –L \
     -H "Authorization: Basic eWh0ZXlzaGVua2lsb0BvcmdhbmlzYWF0aW8uZmk6YWh5MFhhaXRoYTFwbzdpdmFlM3Rob28zbWFpR2FpOE9vRGllOGhlaTdyYWhwaGV1cDU=" \
-    https://example.energiatodistusrekisteri.fi/api/external/aineisto/1/energiatodistukset.csv
+    https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv
 ```
 
 # Aineiston tulkinta
