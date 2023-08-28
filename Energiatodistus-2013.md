@@ -1,3 +1,7 @@
+This page documents the data layout for sending an Energiatodistus 2018 draft into Energiatodistusrekisteri over the [External API](https://github.com/solita/etp-core/wiki/Ulkoinen-energiatodistusrajapinta)
+
+# Skeema
+
 ```json
 {
   "laskuriviviite": "String [1, 6300]?",
