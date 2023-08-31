@@ -26,6 +26,31 @@ curl –L \
     https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv
 ```
 
+Python-ohjelmointikielellä lataaminen onnistuu esimerkiksi näin:
+
+```python
+import urllib.request
+
+# ARA will supply the correct KEY and URL to be used
+KEY = "YXdlc29tZWFzaWFrYXNAZXhhbXBsZS5jb206YXNrZGF1d0FTQVN3VzM0MiUmNDQjIyEhcHBra3NzeQ=="
+URL = "https://private.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv"
+
+DEST = "my.csv"
+
+def fetch_aineisto():
+    headers = {
+        "authorization": f"Basic {KEY}",
+    }
+    req = urllib.request.Request(URL, headers=headers)
+    response = urllib.request.urlopen(req)
+
+    contents = response.read()
+    with open(DEST, "wb") as f:
+        f.write(contents)
+
+    print(f"Received {len(contents)} bytes into {DEST}")
+```
+
 # Aineiston tulkinta
 Palvelun tuottama aineisto on CSV-muodossa niin, että kutakin energiatodistusta vastaa yksi rivi. Rivien sarakejoukko riippuu
 ladatun aineiston tyypistä, ja ne on kuvattu alla olevissa dokumenteissa.
