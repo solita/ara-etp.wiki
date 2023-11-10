@@ -26,6 +26,16 @@ curl –L \
     https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv
 ```
 
+PowerShell -kielellä näin:
+
+```powershell
+$uri = 'https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv'
+$apiKey = 'eWh0ZXlzaGVua2lsb0BvcmdhbmlzYWF0aW8uZmk6YWh5MFhhaXRoYTFwbzdpdmFlM3Rob28zbWFpR2FpOE9vRGllOGhlaTdyYWhwaGV1cDU='
+
+Invoke-WebRequest -Uri "$uri" -OutFile energiatodistukset.csv -Headers @{'authorization'="Basic $apiKey"}
+```
+
+
 Python-ohjelmointikielellä lataaminen onnistuu esimerkiksi näin:
 
 ```python
