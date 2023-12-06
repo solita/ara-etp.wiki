@@ -63,10 +63,19 @@ def fetch_aineisto():
 
 # Aineiston tulkinta
 Palvelun tuottama aineisto on CSV-muodossa niin, että kutakin energiatodistusta vastaa yksi rivi. Rivien sarakejoukko riippuu
-ladatun aineiston tyypistä, ja ne on kuvattu alla olevissa dokumenteissa.
+ladatun aineiston tyypistä. Ainestoja on tällä hetkellä tarjolla kolme erilaista.
+
+Osassa sarakkeita sisältönä on vain tunnistenumero. Näiden selitteet löytyvät [Luokittelut](Aineistopalvelu-Luokittelut) -sivulta.
+
+## Suppea, henkilötietoja sisältävä aineisto
 
 - [suppea-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/13188058/suppea-henkilotietoja-sisaltava-aineisto.pdf)
-- [laaja-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/13188062/laaja-henkilotietoja-sisaltava-aineisto.pdf)
-- [laaja-ei-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/13188065/laaja-ei-henkilotietoja-sisaltava-aineisto.pdf)
+- [esimerkki-energiatodistukset-1.csv](https://github.com/solita/etp-core/files/13587384/energiatodistukset-1.csv)
 
-Lisäksi numeerisena id:na tuotettujen sarakkeiden selitteet löytyvät [Luokittelut](Aineistopalvelu-Luokittelut) -sivulta.
+## Laaja, henkilötietoja sisältävä aineisto
+- [laaja-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/13188062/laaja-henkilotietoja-sisaltava-aineisto.pdf)
+- [esimerkki-energiatodistukset-2.csv](https://github.com/solita/etp-core/files/13587393/energiatodistukset-2.csv)
+
+## Laaja, ei henkilötietoja sisältävä aineisto
+- [laaja-ei-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/etp-core/files/13188065/laaja-ei-henkilotietoja-sisaltava-aineisto.pdf)
+- [esimerkki-energiatodistukset-3.csv](https://github.com/solita/etp-core/files/13587396/energiatodistukset-3.csv)
