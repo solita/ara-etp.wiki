@@ -48,7 +48,7 @@ Tarkenteella rajoitetaan edelleen mahdollista sisältöä
 * Integer EntityId - Numeromuotoinen viite johonkin toiseen käsitteeseen esim. `Integer YritysId`
 * String LocalDate - [ISO 8601 päivämäärä](https://en.wikipedia.org/wiki/ISO_8601) - YYYY-MM-DD
 * Int Year - vuosiluku 0 - 9999
-* String Rakennustunnus - rakennustunnus ks. funktio: [valid-rakennustunnus?](https://github.com/solita/etp-core/blob/develop/etp-backend/src/main/clj/solita/etp/schema/common.clj#L172)
+* String Rakennustunnus - rakennustunnus ks. funktio: [valid-rakennustunnus?](https://github.com/solita/ara-etp/blob/main/etp-core/etp-backend/src/main/clj/solita/etp/schema/common.clj#L172)
 
 Lopussa oleva kysymysmerkki tarkoittaa että arvo voi olla tyhjä (null) tai attribuutin voi jättää kokonaan pois. Jos lopussa ei ole kysymysmerkkiä, niin arvo on pakollinen.
 
@@ -127,7 +127,7 @@ Virhetyypit ja virheiden tietosisältö:
 | Tyyppi | Kuvaus | Sisältö |
 | --- | --- | --- |
 | reitit.coercion/request-coercion | Tiedon rakenne tai sisältö ei vastaa skeemaa. On suositeltavaa toteuttaa laskentaohjelmisto niin että laatija ei voi syöttää tietoa joka ei ole skeeman mukaista. | **errors**: kuvaus virheestä, **value**: lähetetyt tiedot, **schema**: tiedon skeema, joka on määritetty sisäisessä koneluettavassa muodossa |
-| invalid-value | Jonkun attribuutin numeroarvo rikkoo dynaamista virheraja-arvoa. Mille tahansa numeroarvolle on järjestelmässä mahdollista dynaamisesti määrittää virhe- ja varoitusraja-arvot, jotka ovat tarkemmat kuin skeemassa määritetyt yleiset raja-arvot. | Tämä virhe sisältää samat tiedot kuin [varoitus](https://github.com/solita/etp-core/wiki/Ulkoinen-energiatodistusrajapinta#varoitus). Näiden tietojen perusteella laskentaohjelmisto voi näyttää virheilmoituksen niin että se kohdistuu virheelliseen tietoon. |
+| invalid-value | Jonkun attribuutin numeroarvo rikkoo dynaamista virheraja-arvoa. Mille tahansa numeroarvolle on järjestelmässä mahdollista dynaamisesti määrittää virhe- ja varoitusraja-arvot, jotka ovat tarkemmat kuin skeemassa määritetyt yleiset raja-arvot. | Tämä virhe sisältää samat tiedot kuin [varoitus](https://github.com/solita/ara-etp/wiki/Ulkoinen-energiatodistusrajapinta#varoitus). Näiden tietojen perusteella laskentaohjelmisto voi näyttää virheilmoituksen niin että se kohdistuu virheelliseen tietoon. |
 | invalid-sisainen-kuorma | Sisäisessä kuormassa on virheellisiä arvoja, joita ei voi käyttää valitulle käyttötarkoitusluokalle. | **valid-kuorma**: sallitut arvot sisäiseen kuormaan  |
 | invalid-laskutusosoite | Laskutusosoitetta ei ole olemassa tai se ei ole enää laatijan käytettävissä | |
 | invalid-replace | Korvattu energiatodistus tieto on virheellinen | TODO: tarkemmat tiedot, jotta laskentaohjelmisto voisi näyttää virheen paremmin käyttäjälle. |
