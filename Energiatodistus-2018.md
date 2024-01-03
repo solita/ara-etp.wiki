@@ -1,4 +1,4 @@
-This page documents the data layout for sending an Energiatodistus 2018 draft into Energiatodistusrekisteri over the [External API](https://github.com/solita/etp-core/wiki/Ulkoinen-energiatodistusrajapinta)
+This page documents the data layout for sending an Energiatodistus 2018 draft into Energiatodistusrekisteri over the [External API](https://github.com/solita/ara-etp/wiki/Ulkoinen-energiatodistusrajapinta)
 
 # Skeema
 ```json
