@@ -26,8 +26,8 @@ Content-Type: application/json
 Käyttäjätunnistus perustuu [http/basic](https://en.wikipedia.org/wiki/Basic_access_authentication)-menetelmään. Käyttäjätunnus on laatijan sähköpostiosoite ja salasana laatijan määrittämä tiedonsiirron salasana. Nämä tiedot löytyvät laatijan omista tiedoista. 
 
 Jokaisella energiatodistusversiolla on oma json-muotoinen tietosisältö, jonka skeemat löytyvät:
-- [2013](https://github.com/solita/etp-core/wiki/Energiatodistus-2013) 
-- [2018](https://github.com/solita/etp-core/wiki/Energiatodistus-2018) 
+- [2013](https://github.com/solita/ara-etp/wiki/Energiatodistus-2013) 
+- [2018](https://github.com/solita/ara-etp/wiki/Energiatodistus-2018) 
 
 ## Skeeman rakenne
 
