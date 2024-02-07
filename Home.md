@@ -1,1 +1,1 @@
-Welcome to the etp-core wiki!
+Welcome to the etp wiki!
