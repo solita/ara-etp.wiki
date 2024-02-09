@@ -1,0 +1,1 @@
+Energiatodistusrekisterin rajapintapalvelun kautta voit hakea yksittäisen energiatodistuksen tiedot Suomi.fi-palveluväylästä joko pdf-tiedostona tai rakenteellisena tietona.
