@@ -13,7 +13,7 @@ Esimerkkikutsu curl-ohjelmalla rajapintakuvauksen lataamiseksi testiympäristös
 ```sh
 curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/openapi.json" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM"
 ```
-Korvaa `oma-liityntäpalvelin` oman palvelimesi osoitteella `CLASS`, `MEMBER` ja `SUBSYSTEM` oman organisaatiosi tiedoilla. Lisäksi voit tarvita avaimen ja varmenteen autentikoituaksesi organisaatiosi liityntäpalvelimelle. Lisää komentoon `-E cert.pem --key key.pem`, sekä `-k` jotta `curl` luottaa organisaatiosi liityntpäpalvelimen varmenteisiin.
+Korvaa `oma-liityntäpalvelin` oman palvelimesi osoitteella `CLASS`, `MEMBER` ja `SUBSYSTEM` oman organisaatiosi tiedoilla. Lisäksi voit tarvita avaimen ja varmenteen autentikoituaksesi organisaatiosi liityntäpalvelimelle. Lisää komentoon `-E cert.pem --key key.pem`, sekä `-k` jotta `curl` ohittaa organisaatiosi liityntäpalvelimen varmenteiden tarkistamisen.
 
 Kuvauksen voi renederöidä esimerkiksi [swagger.io:n editorin uudella versiolla](https://editor-next.swagger.io/)
 
