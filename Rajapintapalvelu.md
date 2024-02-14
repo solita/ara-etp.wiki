@@ -2,7 +2,7 @@
 
 Energiatodistusrekisterin rajapintapalvelun kautta voit hakea yksittäisen energiatodistuksen tiedot Suomi.fi-palveluväylästä joko pdf-tiedostona tai rakenteellisena tietona.
 
-Lue lisää liittymisestä [energiatodistusrekisterin sivuilta](https://kehitys.energiatodistusrekisteri.fi/energiatodistusrekisterin-rajapintapalvelu).
+Lue lisää liittymisestä [energiatodistusrekisterin sivuilta](https://testi.energiatodistusrekisteri.fi/energiatodistusrekisterin-rajapintapalvelu).
 
 ## Tekniset ohjeet
 Rajapintapalvelu käyttää X-ROADin REST-rajapintaa. Rajapinnan käytöstä on yleinen kuvaus [palveluväylän dokumentaatiossa](https://palveluhallinta.suomi.fi/fi/tuki/artikkelit/592bf54a03f6d100018db5d4) otsikon "2. X-Road-viestiprotokolla RESTille" alta.
