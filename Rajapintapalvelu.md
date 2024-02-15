@@ -27,15 +27,12 @@ Tiedät vain rakennustunnuksen ja haluat saada uusimman energiatodistuksen. Hae 
 curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/v1/energiatodistukset/json/any?rakennustunnus=tunnus" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM"
 ```
 
-Tiedoista nähdään versio-kentästä että rakennukselle on saatavilla vuoden 2018 muotoinen energiatodistus. Energiatodistustunnuksella (id-kenttä) voidaan hakea todistuksen tiedot json-muodossa.
-
+Tiedoista nähdään versio-kentästä että rakennukselle on saatavilla vuoden 2018 muotoinen energiatodistus. Energiatodistustunnuksella (id-kenttä) voidaan hakea todistuksen tiedot json-muodossa. Korvaa `id` polussa todistuksen tunnuksella.
 ```sh
-# Korvaa `id` todistuksen tunnuksella.
 curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/v1/energiatodistukset/json/2018/id" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM"
 ```
 
-Vaihtoehtoisesti voidaan hakea PDF todistuksesta todistuksen tunnuksen perusteella.
+Vaihtoehtoisesti voidaan hakea PDF todistuksesta todistuksen tunnuksen perusteella. Hae todistuksesta ruotsinkielinen pdf jos se on saatavilla ja muutoin suomenkielinen versio --Accept-Language otsikon mukaisesti.
 ```sh
-# Hae todistuksesta ruotsinkielinen pdf jos se on saatavilla ja muutoin suomenkielinen versio --Accept-Language otsikon mukaisesti.
 curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/v1/energiatodistukset/pdf/id" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM" -H "Accept-language: sv,fi;q=0.5" > todistus.pdf
 ```
