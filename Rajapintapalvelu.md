@@ -20,7 +20,7 @@ Kuvauksen voi renederöidä esimerkiksi [swagger.io:n editorin uudella versiolla
 ### Rajapinnan käyttö
 Rajapinnan kautta voi hakea energiatodistuksia JSON-muodossa tai PDF:nä. JSON-muotoisia todistuksia voi hakea versioituina (polussa 2013, tai 2018) tai vain yleistiedot (polussa any). PDF:iä voi hakea ainoastaan todistuksen tunnuksen perusteella.
 
-Esimerkkejä rajapinnan käytöstä:
+#### Esimerkkejä rajapinnan käytöstä:
 
 Tiedät vain rakennustunnuksen ja haluat saada uusimman energiatodistuksen. Hae yleistiedot todistuksista rakennustunnuksella. Korvaa `tunnus` halutulla rakennustunnuksella.
 ```sh
