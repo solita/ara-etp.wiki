@@ -1,6 +1,6 @@
 # Rajapintapalvelu
 
-Energiatodistusrekisterin rajapintapalvelun kautta voit hakea yksittäisen energiatodistuksen tiedot Suomi.fi-palveluväylästä joko PDF-tiedostona tai rakenteellisena tietona (JSON).
+Energiatodistusrekisterin rajapintapalvelun kautta voit hakea energiatodistusten tietoja Suomi.fi-palveluväylästä joko PDF-tiedostona tai rakenteellisena tietona (JSON).
 
 Lue lisää liittymisestä [energiatodistusrekisterin sivuilta](https://testi.energiatodistusrekisteri.fi/energiatodistusrekisterin-rajapintapalvelu).
 
@@ -8,7 +8,7 @@ Lue lisää liittymisestä [energiatodistusrekisterin sivuilta](https://testi.en
 Rajapintapalvelu käyttää X-ROADin REST-rajapintaa. Rajapinnan käytöstä on yleinen kuvaus [palveluväylän dokumentaatiossa](https://palveluhallinta.suomi.fi/fi/tuki/artikkelit/592bf54a03f6d100018db5d4) otsikon "2. X-Road-viestiprotokolla RESTille" alta.
 
 ### Rajapintakuvauksen hakeminen
-Palveluväylän kautta voi hakea ETP:n rajapintapalvelun OpenAPI 3.1-muotoisen rajapintakuvauksen.
+Palveluväylään liittymisen jälkeen voit hakea ETP:n rajapintapalvelun OpenAPI 3.1-muotoisen rajapintakuvauksen.
 Esimerkkikutsu curl-ohjelmalla rajapintakuvauksen lataamiseksi testiympäristössä:
 ```sh
 curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/openapi.json" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM"
