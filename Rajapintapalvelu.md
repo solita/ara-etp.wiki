@@ -1,6 +1,6 @@
 # Rajapintapalvelu
 
-Energiatodistusrekisterin rajapintapalvelun kautta voit hakea yksittäisen energiatodistuksen tiedot Suomi.fi-palveluväylästä joko pdf-tiedostona tai rakenteellisena tietona.
+Energiatodistusrekisterin rajapintapalvelun kautta voit hakea yksittäisen energiatodistuksen tiedot Suomi.fi-palveluväylästä joko PDF-tiedostona tai rakenteellisena tietona (JSON).
 
 Lue lisää liittymisestä [energiatodistusrekisterin sivuilta](https://testi.energiatodistusrekisteri.fi/energiatodistusrekisterin-rajapintapalvelu).
 
@@ -18,16 +18,24 @@ Korvaa `oma-liityntäpalvelin` oman palvelimesi osoitteella `CLASS`, `MEMBER` ja
 Kuvauksen voi renederöidä esimerkiksi [swagger.io:n editorin uudella versiolla](https://editor-next.swagger.io/)
 
 ### Rajapinnan käyttö
-Rajapinnan kautta voi hakea energiatodistuksia JSON-muodossa tai pdf:nä. JSON-muotoisia todistuksia voi hakea versioituina (polussa 2013, tai 2018) tai vain yleistiedot (polussa any).
+Rajapinnan kautta voi hakea energiatodistuksia JSON-muodossa tai PDF:nä. JSON-muotoisia todistuksia voi hakea versioituina (polussa 2013, tai 2018) tai vain yleistiedot (polussa any). PDF:iä voi hakea ainoastaan todistuksen tunnuksen perusteella.
 
 Esimerkkejä rajapinnan käytöstä:
+
+Tiedät vain rakennustunnuksen ja haluat saada uusimman energiatodistuksen. Hae yleistiedot todistuksista rakennustunnuksella. Korvaa `tunnus` halutulla rakennustunnuksella.
 ```sh
-# Hae yleistiedot todistuksista rakennustunnuksella. Korvaa `rakennustunnus` halutulla tunnuksella.
-curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/v1/energiatodistukset/json/any?rakennustunnus=rakennustunnus" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM"
+curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/v1/energiatodistukset/json/any?rakennustunnus=tunnus" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM"
+```
 
-# Hae todistuksesta 2018-versio. Korvaa `id` todistuksen tunnuksella.
+Tiedoista nähdään versio-kentästä että rakennukselle on saatavilla vuoden 2018 muotoinen energiatodistus. Energiatodistustunnuksella (id-kenttä) voidaan hakea todistuksen tiedot json-muodossa.
+
+```sh
+# Korvaa `id` todistuksen tunnuksella.
 curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/v1/energiatodistukset/json/2018/id" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM"
+```
 
-# Hae todistuksesta ruotsinkielinen pdf jos se on saatavilla ja muutoin suomenkielinen versio.
+Vaihtoehtoisesti voidaan hakea PDF todistuksesta todistuksen tunnuksen perusteella.
+```sh
+# Hae todistuksesta ruotsinkielinen pdf jos se on saatavilla ja muutoin suomenkielinen versio --Accept-Language otsikon mukaisesti.
 curl "https://oma-liityntäpalvelin/r1/FI-TEST/GOV/0948320-5/energiatodistusrekisteri-ara-svc/palveluvayla/v1/energiatodistukset/pdf/id" -H "X-Road-Client: FI-TEST/CLASS/MEMBER/SUBSYSTEM" -H "Accept-language: sv,fi;q=0.5" > todistus.pdf
 ```
