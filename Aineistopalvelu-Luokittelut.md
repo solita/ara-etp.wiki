@@ -5,7 +5,7 @@ Tila-id:
 |  4 | korvattu        |
 
 # Perustiedot
-Perustiedot / Kieli:
+## Perustiedot / Kieli
 
 | id | fi            | sv         |
 |----|---------------|------------|
@@ -14,14 +14,14 @@ Perustiedot / Kieli:
 |  2 | Kaksikielinen | Tvåspråkig |
 
 
-Perustiedot / Laatimisvaihe
+## Perustiedot / Laatimisvaihe
 | id | fi                      | sv                |
 |----|-------------------------|-------------------|
 |  0 | Rakennuslupa            | Bygglov           |
 |  1 | Käyttöönotto            | Införandet        |
 |  2 | Olemassa oleva rakennus | Befintlig byggnad |
 
-**Perustiedot / Paakayttotarkoitus-id** versiolle 2013
+## Perustiedot / Paakayttotarkoitus-id versiolle 2013
 | id | fi                                                                | sv                                                           |
 |----|-------------------------------------------------------------------|--------------------------------------------------------------|
 |  1 | 1. Erilliset pientalot                                            | 1. Fristående småhus                                         |
@@ -36,7 +36,7 @@ Perustiedot / Laatimisvaihe
 | 10 | 10. Liikuntahallit, uimahallit, jäähallit, liikenteen rakennukset | 10. Idrottshallar, simhallar, ishallar, byggnader för trafik |
 | 11 | 11. Varastorakennukset ja erilliset moottoriajoneuvosuojat        | 11. Lagerbyggnader och fristående utrymmen för motorfordon   |
 
-**Perustiedot / Paakayttotarkoitus-id** versiolle 2018
+## Perustiedot / Paakayttotarkoitus-id versiolle 2018
 | id | fi                                                            | sv                                                        |
 |----|---------------------------------------------------------------|-----------------------------------------------------------|
 |  1 | 1. Pienet asuinrakennukset                                    | 1. Små bostadsbyggnader                                   |
@@ -52,7 +52,7 @@ Perustiedot / Laatimisvaihe
 
 Perustiedot / Kayttotarkoitus viittaa nimenomaan alakäyttötarkoitusluokkaan.
 
-**Perustiedot / Kayttotarkoitus** Versiolle 2013:
+## Perustiedot / Kayttotarkoitus Versiolle 2013
 |   id | fi                                                                                            | sv                                                                           |
 |------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
 |  YAT | Yhden asunnon talot                                                                           | Hus med en bostad                                                            |
@@ -95,7 +95,7 @@ Perustiedot / Kayttotarkoitus viittaa nimenomaan alakäyttötarkoitusluokkaan.
 |  TSS | Tennis-, squash- ja sulkapallohallit (ennen 7/2016)                                           | Tennis-, squash- och badmintonhallar (före 7/2016)                           |
 |  MMU | Monitoimihallit ja muut urheiluhallit (ennen 7/2016)                                          | Allaktivitetshallar och övriga idrottshallar (före 7/2016)                   |
 
-**Perustiedot / Kayttotarkoitus** Versiolle 2018:
+## Perustiedot / Kayttotarkoitus Versiolle 2018
 
 |   id | fi                                                                          | sv                                                                     |
 |------|-----------------------------------------------------------------------------|------------------------------------------------------------------------|
@@ -138,7 +138,7 @@ Perustiedot / Kayttotarkoitus viittaa nimenomaan alakäyttötarkoitusluokkaan.
 
 # Lähtötiedot
 
-Lähtötiedot / Ilmanvaihto / Tyyppi-id
+## Lähtötiedot / Ilmanvaihto / Tyyppi-id
 | id | fi                                                                    | sv                                                                   |
 |----|-----------------------------------------------------------------------|----------------------------------------------------------------------|
 |  0 | Painovoimainen ilmanvaihtojärjestelmä                                 | Självdragsventilationssystem                                         |
@@ -152,7 +152,7 @@ Lähtötiedot / Ilmanvaihto / Tyyppi-id
 |  8 | Koneellinen tulo- ja poistoilmanvaihtojärjestelmä lämmöntalteenotolla | Mekaniskt till- och frånluftsventilationssystem med värmeåtervinning |
 
 
-Lähtötiedot / Lämmitys / Lämmitysmuoto-N / Id
+## Lähtötiedot / Lämmitys / Lämmitysmuoto-N / Id
 
 | id | fi                      | sv                       |
 |----|-------------------------|--------------------------|
@@ -168,7 +168,7 @@ Lähtötiedot / Lämmitys / Lämmitysmuoto-N / Id
 |  9 | Muu lämmitysjärjestelmä | Annat uppvärmningssystem |
 
 
-Lähtötiedot / Lämmitys / Lämmönjako / Id
+## Lähtötiedot / Lämmitys / Lämmönjako / Id
 
 | id | fi                                                              | sv                                                |
 |----|-----------------------------------------------------------------|---------------------------------------------------|
