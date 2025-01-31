@@ -6,6 +6,7 @@ Aineistojen käyttämiseen tarvitaan Asumisen rahoitus- ja kehittämiskeskuksen 
 - rajapinta-avain: `eWh0ZXlzaGVua2lsb0BvcmdhbmlzYWF0aW8uZmk6YWh5MFhhaXRoYTFwbzdpdmFlM3Rob28zbWFpR2FpOE9vRGllOGhlaTdyYWhwaGV1cDU=`
 - URL: `https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv`
 
+## Yleiskuva
 Aineisto haetaan kahdessa vaiheessa. Ensiksi tehdään HTTPS GET -pyyntö ARAn toimittamaan URL-osoitteeseen, jossa on Authorization -headeriin merkitty arvoksi "Basic ${API_KEY}", eli esimerkin tapauksessa:
 
     Basic eWh0ZXlzaGVua2lsb0BvcmdhbmlzYWF0aW8uZmk6YWh5MFhhaXRoYTFwbzdpdmFlM3Rob28zbWFpR2FpOE9vRGllOGhlaTdyYWhwaGV1cDU=
@@ -18,6 +19,13 @@ Jos HTTP-asiakasohjelma seuraa HTTP 302 –uudelleenohjauksia automaattisesti, e
 
 Jos HTTP-asiakasohjelma ei automaattisesti seuraa HTTP 302 -uudelleenohjausta, palveluun liittyjän tulee toteuttaa se niin, että lataus aloitetaan allekirjoituksen voimassaoloajan sisällä.
 
+## Domainien salliminen
+**Huomaa koskien palomuureja tai valikoivasti liikenteen sallivia välityspalvelimia**, että redirectin kohde-domain
+on eri kuin se, mihin ensimmäinen pyyntö tehdään. Kumpikaan ei näistä normaalisti vaihdu, mutta jos omassa verkossasi
+tarvitset välityspalvelimeen domainin avatuksi, avaa ensin ARAn antama URL ja sitten esimerkiksi `curl -i` avulla katso
+vastauksen `Location` -headerista toinen tarpeellinen domain.
+
+## Esimerkkejä
 Esimerkin tapauksessa `curl` -työkalulla lataaminen tehtäisiin komennolla
 
 ```bash
