@@ -81,18 +81,18 @@ Osassa sarakkeita sisältönä on vain tunnistenumero. Näiden selitteet löytyv
 
 - [esimerkki-energiatodistukset-1.csv](https://github.com/solita/ara-etp/files/13816887/energiatodistukset-1.csv)
 
-- [esimerkki-luonnos-2026-energiatodistukset-1.csv](https://github.com/user-attachments/files/27363146/luonnos-2026-energiatodistukset-1.csv)
+[esimerkki-luonnos-2026-energiatodistukset-1.csv](https://github.com/user-attachments/files/29036649/esimerkki-luonnos-2026-energiatodistukset-1.csv)
 
 ## Laaja, henkilötietoja sisältävä aineisto
 - [laaja-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/ara-etp/files/13816889/laaja-henkilotietoja-sisaltava-aineisto.pdf)
 
 - [esimerkki-energiatodistukset-2.csv](https://github.com/solita/ara-etp/files/13816893/energiatodistukset-2.csv)
 
-- [esimerkki-luonnos-2026-energiatodistukset-2.csv](https://github.com/user-attachments/files/27363183/luonnos-2026-energiatodistukset-2.csv)
+[esimerkki-luonnos-2026-energiatodistukset-2.csv](https://github.com/user-attachments/files/29036657/esimerkki-luonnos-2026-energiatodistukset-2.csv)
 
 ## Laaja, ei henkilötietoja sisältävä aineisto
 - [laaja-ei-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/ara-etp/files/13816896/laaja-ei-henkilotietoja-sisaltava-aineisto.pdf)
 
 - [esimerkki-energiatodistukset-3.csv](https://github.com/solita/ara-etp/files/13816898/energiatodistukset-3.csv)
 
-- [esimerkki-luonnos-2026-energiatodistukset-3.csv](https://github.com/user-attachments/files/27363206/luonnos-2026-energiatodistukset-3.csv)
+[esimerkki-luonnos-2026-energiatodistukset-3.csv](https://github.com/user-attachments/files/29036659/esimerkki-luonnos-2026-energiatodistukset-3.csv)
