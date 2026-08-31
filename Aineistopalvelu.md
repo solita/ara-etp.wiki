@@ -28,7 +28,7 @@ vastauksen `Location` -headerista toinen tarpeellinen domain.
 ## Esimerkkejä
 Esimerkin tapauksessa `curl` -työkalulla lataaminen tehtäisiin komennolla
 
-```bash
+```
 curl –L \
     -H "Authorization: Basic eWh0ZXlzaGVua2lsb0BvcmdhbmlzYWF0aW8uZmk6YWh5MFhhaXRoYTFwbzdpdmFlM3Rob28zbWFpR2FpOE9vRGllOGhlaTdyYWhwaGV1cDU=" \
     https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv
@@ -36,7 +36,7 @@ curl –L \
 
 PowerShell -kielellä näin:
 
-```powershell
+```
 $uri = 'https://example.energiatodistusrekisteri.fi/api/external/aineistot/1/energiatodistukset.csv'
 $apiKey = 'eWh0ZXlzaGVua2lsb0BvcmdhbmlzYWF0aW8uZmk6YWh5MFhhaXRoYTFwbzdpdmFlM3Rob28zbWFpR2FpOE9vRGllOGhlaTdyYWhwaGV1cDU='
 
@@ -46,7 +46,7 @@ Invoke-WebRequest -Uri "$uri" -OutFile energiatodistukset.csv -Headers @{'author
 
 Python-ohjelmointikielellä lataaminen onnistuu esimerkiksi näin:
 
-```python
+```
 import urllib.request
 
 # Varke will supply the correct KEY and URL to be used
