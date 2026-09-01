@@ -92,8 +92,7 @@ Osassa sarakkeita sisältönä on vain tunnistenumero. Näiden selitteet löytyv
 - [esimerkki_2026_energiatodistukset-2.csv](https://github.com/user-attachments/files/29733686/esimerkki_2026_energiatodistukset-2.csv)
 
 ## Laaja, ei henkilötietoja sisältävä aineisto
-- [laaja-ei-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/ara-etp/files/13816896/laaja-ei-henkilotietoja-
-sisaltava-aineisto.pdf)
+- [laaja-ei-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/ara-etp/files/13816896/laaja-ei-henkilotietoja-sisaltava-aineisto.pdf)
 
 - [esimerkki-energiatodistukset-3.csv](https://github.com/solita/ara-etp/files/13816898/energiatodistukset-3.csv)
 
