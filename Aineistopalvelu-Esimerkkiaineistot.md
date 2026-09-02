@@ -8,7 +8,7 @@ Tähän on koottuna esimerkkejä aineistopalvelun aineistoista.
 
 - [esimerkki-energiatodistukset-1.csv](https://github.com/solita/ara-etp/files/13816887/energiatodistukset-1.csv)
 
-- [esimerkki_2026_luonnos_energiatodistukset-1.csv](https://github.com/user-attachments/files/29733699/esimerkki_2026_energiatodistukset-1.csv)
+- [esimerkki_luonnos_2026_energiatodistukset-1.csv](https://github.com/user-attachments/files/29733699/esimerkki_2026_energiatodistukset-1.csv)
 
 ## Laaja, henkilötietoja sisältävä aineisto
 - [laaja-henkilotietoja-sisaltava-aineisto.pdf](https://github.com/solita/ara-etp/files/13816889/laaja-henkilotietoja-sisaltava-aineisto.pdf)
@@ -24,4 +24,4 @@ Tähän on koottuna esimerkkejä aineistopalvelun aineistoista.
 - [esimerkki-energiatodistukset-3.csv](https://github.com/solita/ara-etp/files/13816898/energiatodistukset-3.csv)
 
 
-- [esimerkki_2026_luonnos_energiatodistukset-3.csv](https://github.com/user-attachments/files/29733667/esimerkki_2026_energiatodistukset-3.csv)
+- [esimerkki_luonnos_2026_energiatodistukset-3.csv](https://github.com/user-attachments/files/29733667/esimerkki_2026_energiatodistukset-3.csv)
